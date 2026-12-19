@@ -1,0 +1,53 @@
+{
+  "verified_at_local": "2026-12-19T09:33:00+08:00",
+  "network": "192.168.31.0/24",
+  "local_ip": "192.168.31.21",
+  "method": "Opple v2 SearchDevice_req sent to every 192.168.31.1-254 unicast address and to 192.168.31.255; local socket bound to UDP 55001",
+  "responder_count": 4,
+  "responders": [
+    {
+      "responder_ip": "192.168.31.110",
+      "class_sku": "0x29010001",
+      "mac": "88:a6:8d:0b:81:38",
+      "device_id": 4755644,
+      "local_ip": "192.168.31.110",
+      "desc": "Digt_8138",
+      "version": 2827,
+      "project_code": 2030,
+      "body_len": 63
+    },
+    {
+      "responder_ip": "192.168.31.146",
+      "class_sku": "0x29070004",
+      "mac": "88:a6:8d:37:cb:2e",
+      "device_id": 4754860,
+      "local_ip": "192.168.31.146",
+      "desc": "Digt_CB2E",
+      "version": 2866,
+      "project_code": 2030,
+      "body_len": 63
+    },
+    {
+      "responder_ip": "192.168.31.161",
+      "class_sku": "0x29010002",
+      "mac": "88:a6:8d:2c:d9:e6",
+      "device_id": 4818481,
+      "local_ip": "192.168.31.161",
+      "desc": "Digt_D9E6",
+      "version": 1984,
+      "project_code": null,
+      "body_len": 53
+    },
+    {
+      "responder_ip": "192.168.31.208",
+      "class_sku": "0x29010002",
+      "mac": "90:7a:be:00:e9:bc",
+      "device_id": 4754861,
+      "local_ip": "192.168.31.208",
+      "desc": "Digt_E9BC",
+      "version": 1984,
+      "project_code": null,
+      "body_len": 53
+    }
+  ]
+}

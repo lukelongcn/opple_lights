@@ -1,0 +1,98 @@
+[
+  {
+    "name": "第一盏",
+    "ip": "192.168.31.146",
+    "mac": "88a68d37cb2e",
+    "device_id": "4754860",
+    "original_brightness": 64,
+    "test_brightness": 63,
+    "ok": true,
+    "errors": [],
+    "write_test_exit": 0,
+    "write_test_ack": 0,
+    "state_after_test": {
+      "power_on": 1,
+      "brightness": 63,
+      "color_temperature_kelvin": 4000
+    },
+    "write_restore_exit": 0,
+    "write_restore_ack": 0,
+    "final_state": {
+      "power_on": 1,
+      "brightness": 64,
+      "color_temperature_kelvin": 4000
+    }
+  },
+  {
+    "name": "第二盏",
+    "ip": "192.168.31.208",
+    "mac": "907abe00e9bc",
+    "device_id": "4754861",
+    "original_brightness": 200,
+    "test_brightness": 199,
+    "ok": true,
+    "errors": [],
+    "write_test_exit": 0,
+    "write_test_ack": 0,
+    "state_after_test": {
+      "power_on": 1,
+      "brightness": 199,
+      "color_temperature_kelvin": 5700
+    },
+    "write_restore_exit": 0,
+    "write_restore_ack": 0,
+    "final_state": {
+      "power_on": 1,
+      "brightness": 200,
+      "color_temperature_kelvin": 5700
+    }
+  },
+  {
+    "name": "第三盏",
+    "ip": "192.168.31.110",
+    "mac": "88a68d0b8138",
+    "device_id": "4755644",
+    "original_brightness": 255,
+    "test_brightness": 254,
+    "ok": true,
+    "errors": [],
+    "write_test_exit": 0,
+    "write_test_ack": 0,
+    "state_after_test": {
+      "power_on": 1,
+      "brightness": 254,
+      "color_temperature_kelvin": 5700
+    },
+    "write_restore_exit": 0,
+    "write_restore_ack": 0,
+    "final_state": {
+      "power_on": 1,
+      "brightness": 255,
+      "color_temperature_kelvin": 5700
+    }
+  },
+  {
+    "name": "第四盏",
+    "ip": "192.168.31.161",
+    "mac": "88a68d2cd9e6",
+    "device_id": "4818481",
+    "original_brightness": 255,
+    "test_brightness": 254,
+    "ok": true,
+    "errors": [],
+    "write_test_exit": 0,
+    "write_test_ack": 0,
+    "state_after_test": {
+      "power_on": 1,
+      "brightness": 254,
+      "color_temperature_kelvin": 5700
+    },
+    "write_restore_exit": 0,
+    "write_restore_ack": 0,
+    "final_state": {
+      "power_on": 1,
+      "brightness": 255,
+      "color_temperature_kelvin": 5700
+    }
+  }
+]

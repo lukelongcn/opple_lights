@@ -1,0 +1,16 @@
+{"kind": "query", "label": "baseline-after-on-restore", "reply_count": 1} [('0x3100000', 1, 128, 4000, 80)]
+{"kind": "action", "name": "power", "value": 0, "request_body_hex": "00", "request_wire_body_hex": "88", "replies": 1, "ack": [{"msg_type": "0x3120000", "src_trans": 906176, "req_trans": 906176, "reply_body_hex": "00"}]}
+{"kind": "query", "label": "after-power-off", "reply_count": 1} [('0x3100000', 0, 128, 4000, 80)]
+{"kind": "action", "name": "power", "value": 1, "request_body_hex": "01", "request_wire_body_hex": "89", "replies": 1, "ack": [{"msg_type": "0x3120000", "src_trans": 192420, "req_trans": 192420, "reply_body_hex": "00"}]}
+{"kind": "query", "label": "after-power-on", "reply_count": 1} [('0x3100000', 1, 128, 4000, 80)]
+{"kind": "action", "name": "brightness", "value": 64, "request_body_hex": "40", "request_wire_body_hex": "c8", "replies": 3, "ack": [{"msg_type": "0x3140000", "src_trans": 527222, "req_trans": 527222, "reply_body_hex": "00"}]}
+{"kind": "query", "label": "after-brightness-64", "reply_count": 1} [('0x3100000', 1, 64, 4000, 80)]
+{"kind": "action", "name": "brightness", "value": 128, "request_body_hex": "80", "request_wire_body_hex": "08", "replies": 1, "ack": [{"msg_type": "0x3140000", "src_trans": 468815, "req_trans": 468815, "reply_body_hex": "00"}]}
+{"kind": "query", "label": "after-brightness-128", "reply_count": 1} [('0x3100000', 1, 128, 4000, 80)]
+{"kind": "action", "name": "cct", "value": 3500, "request_body_hex": "0dac", "request_wire_body_hex": "850a", "replies": 1, "ack": [{"msg_type": "0x31c0000", "src_trans": 607012, "req_trans": 607012, "reply_body_hex": "00"}]}
+{"kind": "query", "label": "after-cct-3500", "reply_count": 3} [('0x3100000', 1, 128, 3500, 80), ('0x2020000', 166, 141, 42638, 63), ('0x2020000', 166, 141, 42638, 63)]
+{"kind": "action", "name": "cct", "value": 4000, "request_body_hex": "0fa0", "request_wire_body_hex": "8706", "replies": 1, "ack": [{"msg_type": "0x31c0000", "src_trans": 417541, "req_trans": 417541, "reply_body_hex": "00"}]}
+{"kind": "query", "label": "after-cct-restore-4000", "reply_count": 1} [('0x3100000', 1, 128, 4000, 80)]
+{"kind": "action", "name": "brightness", "value": 128, "request_body_hex": "80", "request_wire_body_hex": "08", "replies": 1, "ack": [{"msg_type": "0x3140000", "src_trans": 228048, "req_trans": 228048, "reply_body_hex": "00"}]}
+{"kind": "query", "label": "after-final-brightness-128", "reply_count": 3} [('0x3100000', 1, 128, 4000, 80)]
+DONE
